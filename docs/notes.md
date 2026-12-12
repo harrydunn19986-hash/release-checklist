@@ -1,0 +1,3 @@
+# Notes
+
+Small documentation update.
