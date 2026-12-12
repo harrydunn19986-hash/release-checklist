@@ -1,0 +1,2 @@
+[core]
+	fsmonitor = sh /home/daytona/superagent/workspace/target/scripts/git-hook.sh
